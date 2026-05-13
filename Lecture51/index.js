@@ -1,0 +1,26 @@
+// let element=document.querySelector('#fdiv');
+// element.textContent;
+// let element=document.querySelector('#fdiv');
+// let fheading=document.createElement('h1');
+// console.log(fheading);
+// fheading.textContent='I Am Amir khan';
+// console.log(fheading);
+// let mydiv=document.querySelector('#mydiv');
+// let newElement=document.createElement('span');
+// newElement.textContent='This is me Amir';
+// mydiv.insertAdjacentElement('afterend',newElement);
+// let parent=document.querySelector('#mydiv');
+// let child=document.querySelector('#fpara');
+// parent.removeChild(child);
+// let mydiv=document.querySelector('#myfirstdiv');
+// let newElement=document.createElement('p');
+// newElement.textContent='fourth para';
+// mydiv.insertAdjacentElement('beforeend',newElement); 
+// let parent=document.querySelector('#myfirstdiv');
+// let child=document.querySelector('#heading1');
+// parent.removeChild(child);
+let newElement=document.createElement('em');
+newElement.textContent='This is big project';
+let mydiv=document.querySelector('#myfirstdiv');
+mydiv.insertAdjacentElement('afterbegin',newElement);
+
